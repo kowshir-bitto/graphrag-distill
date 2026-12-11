@@ -1,0 +1,21 @@
+# Core ML
+torch>=2.4
+transformers>=4.56
+datasets>=3.0
+peft>=0.22
+trl>=0.23
+accelerate>=1.0
+sentence-transformers>=3.0
+
+# Retrieval / graph
+networkx>=3.2
+numpy>=1.26
+
+# LLM client (talks to vLLM's OpenAI-compatible server)
+openai>=1.40
+
+# Figures
+matplotlib>=3.8
+
+# Serving (teacher + student). Install in its own environment if it conflicts with torch above:
+#   pip install vllm>=0.11

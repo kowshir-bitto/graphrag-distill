@@ -1,0 +1,392 @@
+{
+ "hotpot|teacher|none": {
+  "EM": 26.5,
+  "F1": 36.498069087613274,
+  "Acc": 29.75,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 4.452011025120155,
+  "by_type": {
+   "bridge": 19.218241042345277,
+   "comparison": 64.51612903225806
+  }
+ },
+ "hotpot|teacher|rag": {
+  "EM": 55.25,
+  "F1": 69.11075190920909,
+  "Acc": 62.0,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 4.382920639999757,
+  "by_type": {
+   "bridge": 58.63192182410424,
+   "comparison": 73.11827956989248
+  }
+ },
+ "hotpot|teacher|graph": {
+  "EM": 55.75,
+  "F1": 69.9118181543491,
+  "Acc": 63.74999999999999,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 5.409452534259726,
+  "by_type": {
+   "bridge": 60.91205211726385,
+   "comparison": 73.11827956989248
+  }
+ },
+ "hotpot|base|none": {
+  "EM": 11.25,
+  "F1": 18.246569169134958,
+  "Acc": 17.0,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 2.241569629109963,
+  "by_type": {
+   "bridge": 7.166123778501629,
+   "comparison": 49.46236559139785
+  }
+ },
+ "hotpot|base|rag": {
+  "EM": 28.999999999999996,
+  "F1": 43.02637946250891,
+  "Acc": 46.75,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.7926894117399024,
+  "by_type": {
+   "bridge": 45.27687296416938,
+   "comparison": 51.61290322580645
+  }
+ },
+ "hotpot|base|graph": {
+  "EM": 39.75,
+  "F1": 53.63311526931462,
+  "Acc": 47.25,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.9478986626899314,
+  "by_type": {
+   "bridge": 46.90553745928339,
+   "comparison": 48.38709677419355
+  }
+ },
+ "hotpot|answer|none": {
+  "EM": 18.75,
+  "F1": 26.093671606171608,
+  "Acc": 20.75,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.14295118592006475,
+  "by_type": {
+   "bridge": 12.052117263843648,
+   "comparison": 49.46236559139785
+  }
+ },
+ "hotpot|answer|rag": {
+  "EM": 47.25,
+  "F1": 60.78679653679654,
+  "Acc": 51.5,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.216489075579957,
+  "by_type": {
+   "bridge": 49.185667752442995,
+   "comparison": 59.13978494623656
+  }
+ },
+ "hotpot|answer|graph": {
+  "EM": 51.24999999999999,
+  "F1": 64.29263294177088,
+  "Acc": 55.25,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.344804593220033,
+  "by_type": {
+   "bridge": 55.37459283387622,
+   "comparison": 54.83870967741935
+  }
+ },
+ "hotpot|path|none": {
+  "EM": 17.25,
+  "F1": 24.849640147434265,
+  "Acc": 19.0,
+  "path_prec": 15.707236842105264,
+  "hops": 1216,
+  "latency": 1.5525396364001791,
+  "by_type": {
+   "bridge": 9.77198697068404,
+   "comparison": 49.46236559139785
+  }
+ },
+ "hotpot|path|rag": {
+  "EM": 45.75,
+  "F1": 58.8596791779716,
+  "Acc": 50.74999999999999,
+  "path_prec": 57.43834526650756,
+  "hops": 1257,
+  "latency": 1.7503277648900257,
+  "by_type": {
+   "bridge": 49.185667752442995,
+   "comparison": 55.91397849462365
+  }
+ },
+ "hotpot|path|graph": {
+  "EM": 46.5,
+  "F1": 60.2119708994709,
+  "Acc": 51.5,
+  "path_prec": 69.32006633499171,
+  "hops": 1206,
+  "latency": 1.8184987768400607,
+  "by_type": {
+   "bridge": 50.4885993485342,
+   "comparison": 54.83870967741935
+  }
+ },
+ "hotpot|cot|none": {
+  "EM": 18.0,
+  "F1": 25.30855877214573,
+  "Acc": 19.25,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.9377709150700321,
+  "by_type": {
+   "bridge": 8.143322475570033,
+   "comparison": 55.91397849462365
+  }
+ },
+ "hotpot|cot|rag": {
+  "EM": 45.25,
+  "F1": 58.3359244921745,
+  "Acc": 49.5,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 1.1207642320200466,
+  "by_type": {
+   "bridge": 46.579804560260584,
+   "comparison": 59.13978494623656
+  }
+ },
+ "hotpot|cot|graph": {
+  "EM": 43.5,
+  "F1": 59.183281995781996,
+  "Acc": 49.75,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 1.2104426704801154,
+  "by_type": {
+   "bridge": 47.88273615635179,
+   "comparison": 55.91397849462365
+  }
+ },
+ "2wiki|teacher|none": {
+  "EM": 18.0,
+  "F1": 24.82303840780724,
+  "Acc": 25.0,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 11.571952012769943,
+  "by_type": {
+   "compositional": 11.578947368421053,
+   "comparison": 60.86956521739131,
+   "bridge_comparison": 34.065934065934066,
+   "inference": 10.0
+  }
+ },
+ "2wiki|teacher|rag": {
+  "EM": 44.5,
+  "F1": 51.61869310743715,
+  "Acc": 55.75,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 9.511966771079969,
+  "by_type": {
+   "compositional": 44.73684210526316,
+   "comparison": 91.30434782608695,
+   "bridge_comparison": 56.043956043956044,
+   "inference": 48.0
+  }
+ },
+ "2wiki|teacher|graph": {
+  "EM": 38.5,
+  "F1": 45.71474138759804,
+  "Acc": 51.24999999999999,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 7.101650788619845,
+  "by_type": {
+   "compositional": 49.473684210526315,
+   "comparison": 92.7536231884058,
+   "bridge_comparison": 25.274725274725274,
+   "inference": 48.0
+  }
+ },
+ "2wiki|answer|none": {
+  "EM": 21.5,
+  "F1": 25.36474775224775,
+  "Acc": 22.5,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.13780267421985626,
+  "by_type": {
+   "compositional": 10.0,
+   "comparison": 43.47826086956522,
+   "bridge_comparison": 45.05494505494506,
+   "inference": 0.0
+  }
+ },
+ "2wiki|answer|rag": {
+  "EM": 40.5,
+  "F1": 48.267911255411256,
+  "Acc": 49.25,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.23494363414014516,
+  "by_type": {
+   "compositional": 45.78947368421053,
+   "comparison": 72.46376811594203,
+   "bridge_comparison": 51.64835164835166,
+   "inference": 26.0
+  }
+ },
+ "2wiki|answer|graph": {
+  "EM": 43.75,
+  "F1": 50.81213924963925,
+  "Acc": 52.75,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 0.3418259818500519,
+  "by_type": {
+   "compositional": 51.05263157894737,
+   "comparison": 71.01449275362319,
+   "bridge_comparison": 56.043956043956044,
+   "inference": 28.000000000000004
+  }
+ },
+ "2wiki|path|none": {
+  "EM": 19.25,
+  "F1": 24.251424341941586,
+  "Acc": 21.0,
+  "path_prec": 5.781990521327014,
+  "hops": 1055,
+  "latency": 1.5217353280104362,
+  "by_type": {
+   "compositional": 7.894736842105263,
+   "comparison": 44.927536231884055,
+   "bridge_comparison": 41.75824175824176,
+   "inference": 0.0
+  }
+ },
+ "2wiki|path|rag": {
+  "EM": 37.25,
+  "F1": 44.63573815073815,
+  "Acc": 46.75,
+  "path_prec": 60.645161290322584,
+  "hops": 1085,
+  "latency": 1.7478472032698846,
+  "by_type": {
+   "compositional": 44.73684210526316,
+   "comparison": 84.05797101449275,
+   "bridge_comparison": 37.362637362637365,
+   "inference": 20.0
+  }
+ },
+ "2wiki|path|graph": {
+  "EM": 41.0,
+  "F1": 49.16599927849927,
+  "Acc": 53.0,
+  "path_prec": 66.69776119402985,
+  "hops": 1072,
+  "latency": 1.8814128706100381,
+  "by_type": {
+   "compositional": 53.68421052631579,
+   "comparison": 82.6086956521739,
+   "bridge_comparison": 38.46153846153847,
+   "inference": 36.0
+  }
+ },
+ "2wiki|base|none": {
+  "EM": 7.75,
+  "F1": 13.48586174407918,
+  "Acc": 16.5,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 2.6614926371199,
+  "by_type": {
+   "compositional": 5.263157894736842,
+   "comparison": 53.62318840579711,
+   "bridge_comparison": 20.87912087912088,
+   "inference": 0.0
+  }
+ },
+ "2wiki|base|rag": {
+  "EM": 19.5,
+  "F1": 27.771775445881623,
+  "Acc": 34.25,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 1.3706002860701119,
+  "by_type": {
+   "compositional": 37.368421052631575,
+   "comparison": 56.52173913043478,
+   "bridge_comparison": 26.373626373626376,
+   "inference": 6.0
+  }
+ },
+ "2wiki|base|graph": {
+  "EM": 31.75,
+  "F1": 38.89614195268513,
+  "Acc": 41.5,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 1.3179740823604151,
+  "by_type": {
+   "compositional": 37.89473684210527,
+   "comparison": 59.42028985507246,
+   "bridge_comparison": 49.45054945054945,
+   "inference": 16.0
+  }
+ },
+ "2wiki|cot|none": {
+  "EM": 21.5,
+  "F1": 24.459673659673662,
+  "Acc": 22.0,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 1.1190246557602586,
+  "by_type": {
+   "compositional": 6.315789473684211,
+   "comparison": 55.072463768115945,
+   "bridge_comparison": 41.75824175824176,
+   "inference": 0.0
+  }
+ },
+ "2wiki|cot|rag": {
+  "EM": 40.5,
+  "F1": 48.616576479076485,
+  "Acc": 49.25,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 1.2399199933898855,
+  "by_type": {
+   "compositional": 44.73684210526316,
+   "comparison": 81.15942028985508,
+   "bridge_comparison": 50.54945054945055,
+   "inference": 20.0
+  }
+ },
+ "2wiki|cot|graph": {
+  "EM": 42.0,
+  "F1": 49.84686147186147,
+  "Acc": 51.74999999999999,
+  "path_prec": null,
+  "hops": 0,
+  "latency": 1.3660442445802619,
+  "by_type": {
+   "compositional": 50.526315789473685,
+   "comparison": 78.26086956521739,
+   "bridge_comparison": 47.25274725274725,
+   "inference": 28.000000000000004
+  }
+ }
+}

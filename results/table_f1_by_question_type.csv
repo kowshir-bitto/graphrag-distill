@@ -1,0 +1,7 @@
+dataset,type,base_graphrag_Acc,answer_graphrag_Acc,cot_graphrag_Acc,path_graphrag_Acc,teacher_graphrag_Acc
+hotpot,bridge,46.9,55.4,47.9,50.5,60.9
+hotpot,comparison,48.4,54.8,55.9,54.8,73.1
+2wiki,bridge_comparison,49.5,56.0,47.3,38.5,25.3
+2wiki,comparison,59.4,71.0,78.3,82.6,92.8
+2wiki,compositional,37.9,51.1,50.5,53.7,49.5
+2wiki,inference,16.0,28.0,28.0,36.0,48.0

@@ -1,0 +1,11 @@
+dataset,system,rag_Acc,graphrag_Acc,delta,p_value
+hotpot,base,46.75,47.25,0.5,0.8726
+hotpot,answer,51.5,55.25,3.75,0.032
+hotpot,cot,49.5,49.75,0.25,0.9348
+hotpot,path,50.75,51.5,0.75,0.7742
+hotpot,teacher,62.0,63.75,1.75,0.319
+2wiki,base,34.25,41.5,7.25,0.0076
+2wiki,answer,49.25,52.75,3.5,0.0766
+2wiki,cot,49.25,51.75,2.5,0.27
+2wiki,path,46.75,53.0,6.25,0.0056
+2wiki,teacher,55.75,51.25,-4.5,0.048

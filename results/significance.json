@@ -1,0 +1,244 @@
+[
+ {
+  "dataset": "hotpot",
+  "A": "answer/graph",
+  "B": "path/graph",
+  "dAcc": 3.75,
+  "ci": [
+   -0.5,
+   8.0
+  ],
+  "p": 0.0968
+ },
+ {
+  "dataset": "hotpot",
+  "A": "answer/graph",
+  "B": "cot/graph",
+  "dAcc": 5.5,
+  "ci": [
+   1.25,
+   9.75
+  ],
+  "p": 0.0142
+ },
+ {
+  "dataset": "hotpot",
+  "A": "path/graph",
+  "B": "cot/graph",
+  "dAcc": 1.7500000000000002,
+  "ci": [
+   -2.25,
+   5.75
+  ],
+  "p": 0.4372
+ },
+ {
+  "dataset": "hotpot",
+  "A": "base/graph",
+  "B": "base/rag",
+  "dAcc": 0.5,
+  "ci": [
+   -4.0,
+   5.0
+  ],
+  "p": 0.8726
+ },
+ {
+  "dataset": "hotpot",
+  "A": "answer/graph",
+  "B": "answer/rag",
+  "dAcc": 3.75,
+  "ci": [
+   0.5,
+   7.249999999999999
+  ],
+  "p": 0.032
+ },
+ {
+  "dataset": "hotpot",
+  "A": "path/graph",
+  "B": "path/rag",
+  "dAcc": 0.75,
+  "ci": [
+   -3.5000000000000004,
+   4.75
+  ],
+  "p": 0.7742
+ },
+ {
+  "dataset": "hotpot",
+  "A": "cot/graph",
+  "B": "cot/rag",
+  "dAcc": 0.25,
+  "ci": [
+   -3.5000000000000004,
+   4.25
+  ],
+  "p": 0.9348
+ },
+ {
+  "dataset": "hotpot",
+  "A": "teacher/graph",
+  "B": "teacher/rag",
+  "dAcc": 1.7500000000000002,
+  "ci": [
+   -1.5,
+   5.0
+  ],
+  "p": 0.319
+ },
+ {
+  "dataset": "hotpot",
+  "A": "answer/graph",
+  "B": "teacher/graph",
+  "dAcc": -8.5,
+  "ci": [
+   -12.5,
+   -4.5
+  ],
+  "p": 0.0001
+ },
+ {
+  "dataset": "hotpot",
+  "A": "answer/graph",
+  "B": "teacher/rag",
+  "dAcc": -6.75,
+  "ci": [
+   -11.25,
+   -2.25
+  ],
+  "p": 0.0042
+ },
+ {
+  "dataset": "hotpot",
+  "A": "answer/graph",
+  "B": "base/graph",
+  "dAcc": 8.0,
+  "ci": [
+   3.75,
+   12.25
+  ],
+  "p": 0.0001
+ },
+ {
+  "dataset": "2wiki",
+  "A": "answer/graph",
+  "B": "path/graph",
+  "dAcc": -0.25,
+  "ci": [
+   -5.25,
+   4.75
+  ],
+  "p": 0.9542
+ },
+ {
+  "dataset": "2wiki",
+  "A": "answer/graph",
+  "B": "cot/graph",
+  "dAcc": 1.0,
+  "ci": [
+   -4.0,
+   5.75
+  ],
+  "p": 0.7272
+ },
+ {
+  "dataset": "2wiki",
+  "A": "path/graph",
+  "B": "cot/graph",
+  "dAcc": 1.25,
+  "ci": [
+   -3.25,
+   6.0
+  ],
+  "p": 0.6348
+ },
+ {
+  "dataset": "2wiki",
+  "A": "base/graph",
+  "B": "base/rag",
+  "dAcc": 7.249999999999999,
+  "ci": [
+   2.25,
+   12.25
+  ],
+  "p": 0.0076
+ },
+ {
+  "dataset": "2wiki",
+  "A": "answer/graph",
+  "B": "answer/rag",
+  "dAcc": 3.5000000000000004,
+  "ci": [
+   -0.25,
+   7.000000000000001
+  ],
+  "p": 0.0766
+ },
+ {
+  "dataset": "2wiki",
+  "A": "path/graph",
+  "B": "path/rag",
+  "dAcc": 6.25,
+  "ci": [
+   2.0,
+   10.5
+  ],
+  "p": 0.0056
+ },
+ {
+  "dataset": "2wiki",
+  "A": "cot/graph",
+  "B": "cot/rag",
+  "dAcc": 2.5,
+  "ci": [
+   -1.7500000000000002,
+   6.75
+  ],
+  "p": 0.27
+ },
+ {
+  "dataset": "2wiki",
+  "A": "teacher/graph",
+  "B": "teacher/rag",
+  "dAcc": -4.5,
+  "ci": [
+   -8.75,
+   -0.25
+  ],
+  "p": 0.048
+ },
+ {
+  "dataset": "2wiki",
+  "A": "answer/graph",
+  "B": "teacher/graph",
+  "dAcc": 1.5,
+  "ci": [
+   -3.75,
+   6.75
+  ],
+  "p": 0.6136
+ },
+ {
+  "dataset": "2wiki",
+  "A": "answer/graph",
+  "B": "teacher/rag",
+  "dAcc": -3.0,
+  "ci": [
+   -8.25,
+   2.5
+  ],
+  "p": 0.3046
+ },
+ {
+  "dataset": "2wiki",
+  "A": "answer/graph",
+  "B": "base/graph",
+  "dAcc": 11.25,
+  "ci": [
+   6.25,
+   16.5
+  ],
+  "p": 0.0001
+ }
+]

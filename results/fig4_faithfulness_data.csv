@@ -1,0 +1,7 @@
+dataset,retrieval,path_precision_pct,hops
+hotpot,none,15.71,1216
+hotpot,rag,57.44,1257
+hotpot,graph,69.32,1206
+2wiki,none,5.78,1055
+2wiki,rag,60.65,1085
+2wiki,graph,66.7,1072

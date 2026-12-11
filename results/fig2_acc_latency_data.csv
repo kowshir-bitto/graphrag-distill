@@ -1,0 +1,16 @@
+system,retrieval,mean_Acc,mean_latency_s
+base,none,16.75,2.452
+base,rag,40.5,1.082
+base,graph,44.38,1.133
+answer,none,21.62,0.14
+answer,rag,50.38,0.226
+answer,graph,54.0,0.343
+cot,none,20.62,1.028
+cot,rag,49.38,1.18
+cot,graph,50.75,1.288
+path,none,20.0,1.537
+path,rag,48.75,1.749
+path,graph,52.25,1.85
+teacher,none,27.38,8.012
+teacher,rag,58.88,6.947
+teacher,graph,57.5,6.256
