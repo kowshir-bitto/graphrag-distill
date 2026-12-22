@@ -79,13 +79,3 @@ TEACHER_PID=<pid> bash run_pipeline.sh     # START=4 resumes at LoRA training
 ```
 
 Outputs go to `results/`.
-
-## Citation
-
-```bibtex
-@misc{graphrag_distill,
-  title  = {GraphRAG-Distill: Distilling Graph-Grounded Multi-Hop Reasoning into Small Language Models},
-  author = {TODO},
-  year   = {2026}
-}
-```
